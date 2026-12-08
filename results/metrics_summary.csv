@@ -1,0 +1,7 @@
+Model,Accuracy,Precision,Recall (Sensitivity),F1-Score,ROC-AUC
+Phase 1: Baseline ANN (15 Sigmoid),0.9884,1.0,0.9688,0.9841,1.0
+Phase 2: Improved ANN (32-16 ReLU),0.9884,1.0,0.9688,0.9841,1.0
+SVM (RBF Kernel),0.9767,1.0,0.9375,0.9677,1.0
+Random Forest,0.9767,1.0,0.9375,0.9677,0.9991
+Gradient Boosting,0.9767,1.0,0.9375,0.9677,0.9988
+Phase 2: Improved ANN (Threshold=0.35),1.0,1.0,1.0,1.0,1.0
